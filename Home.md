@@ -14,3 +14,7 @@ Planning to add:
 1. Double jumping
 
 
+current screenshot
+![screenshot1](https://imgur.com/uUWmRVE)
+
+
