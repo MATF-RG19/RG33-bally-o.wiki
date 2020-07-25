@@ -15,6 +15,6 @@ Planning to add:
 
 
 current screenshot
-![screenshot1](https://imgur.com/uUWmRVE)
+![](https://imgur.com/uUWmRVE)
 
 
