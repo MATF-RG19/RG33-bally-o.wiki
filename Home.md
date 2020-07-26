@@ -3,11 +3,11 @@ Welcome to the RG33-bally-o wiki!
 A simple platformer game made in OpenGL/freeGLUT API.
 
 Currently added:
-1. Basic functionalities of a game (movement, simple physics, collision detection with floor, pausing, restart)
+1. Basic functionalities of a game (movement, simple physics, collision detection with floor, pausing, restart, game over mechanics)
 1. Helper functions for drawing our simple objects with triangle strips, by using parametrization and normal vectors (cube, sphere)
 1. Collision detection events for hitting the floor.
 1. Camera movements with our player
-1. Refactored some of the code, added structures for more simplicity and readability, added a settings header that can be used to altern animations
+1. Refactored code, added structures for more simplicity and readability, added a settings header that can be used to change animation preferences
 1. multiple jumping
 1. efficient cubes for drawing
 
