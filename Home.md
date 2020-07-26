@@ -8,12 +8,15 @@ Currently added:
 1. Collision detection events for hitting the floor.
 1. Camera movements with our player
 1. Refactored some of the code, added structures for more simplicity and readability, added a settings header that can be used to altern animations
+1. multiple jumping
+1. efficient cubes for drawing
+
 
 
 Planning to add:
 1. Map generation with random numbers, platforms will be drawn instead of using gitSolidCubes
 1. Collision detection with tiles and a camera
-1. Double jumping
+
 
 
 current screenshot
