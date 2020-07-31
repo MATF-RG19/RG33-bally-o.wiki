@@ -12,8 +12,6 @@ Currently added:
 1. efficient cubes for drawing
 1. Map generation with random numbers, platforms will be drawn instead of using gitSolidCubes
 
-current screenshoot
-<img src="https://imgur.com/uUWmRVE" >
 
 ## How to run this
 1. clone repo
