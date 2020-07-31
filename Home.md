@@ -13,7 +13,7 @@ Currently added:
 1. Map generation with random numbers, platforms will be drawn instead of using gitSolidCubes
 
 current screenshoot
-![nema](https://imgur.com/uUWmRVE)
+<img src="https://imgur.com/uUWmRVE" />
 
 ## How to run this
 1. clone repo
