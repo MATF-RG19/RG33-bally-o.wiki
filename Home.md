@@ -22,13 +22,13 @@ current screenshoot
 
 ## Movement
 
-w - jump
-d - move right
-a - move left
-q - pause game
-r - restart game
-
-esc - close window
+* w - jump
+* d - move right
+* a - move left
+* q - pause game
+* p - game start
+* r - restart game
+* esc - close window
 
 
 
