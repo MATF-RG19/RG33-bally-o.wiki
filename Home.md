@@ -20,7 +20,8 @@ current screenshoot
 1. make
 1. ./Bally-o
 
-##Movement
+## Movement
+
 w - jump
 d - move right
 a - move left
