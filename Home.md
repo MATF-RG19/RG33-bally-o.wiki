@@ -12,20 +12,22 @@ Currently added:
 1. efficient cubes for drawing
 1. Map generation with random numbers, platforms will be drawn instead of using gitSolidCubes
 
-
-
-Planning to add:
-1. Collision detection with tiles and a camera
-1. Faster camera movement
-
-
-
-current screenshot
-![](https://imgur.com/uUWmRVE)
+current screenshoot
+![nema](https://imgur.com/uUWmRVE)
 
 ## How to run this
+1. clone repo
 1. make
 1. ./Bally-o
+
+##Movement
+w - jump
+d - move right
+a - move left
+q - pause game
+r - restart game
+
+esc - close window
 
 
 
