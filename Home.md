@@ -10,7 +10,9 @@ Currently added:
 1. Refactored code, added structures for more simplicity and readability, added a settings header that can be used to change animation preferences
 1. multiple jumping
 1. efficient cubes for drawing
-1. Map generation with random numbers, platforms will be drawn instead of using gitSolidCubes
+1. Map generation with random numbers, platforms will be drawn instead of using glutSolidCube function.
+
+
 
 
 ## How to run this
