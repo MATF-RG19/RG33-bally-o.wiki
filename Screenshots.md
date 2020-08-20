@@ -30,5 +30,5 @@ Since nothing has been changed visual-wise, its the same as second.
 - Added collision detection for player and tiles.
 
 
-Sample video can be seen [here](https://drive.google.com/file/d/1qCyoGGtZwphivTNb4iXhp9a_6g4e6u6D/view?usp=sharing)
+Sample video can be seen [here](https://drive.google.com/file/d/1qCyoGGtZwphivTNb4iXhp9a_6g4e6u6D/view?usp=sharing).
 
